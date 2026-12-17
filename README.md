@@ -33,6 +33,10 @@ python royer/audit_royer.py /path/to/generated-run-directory --code royer/royer_
 
 The exact v0.2 source code, including its legacy defaults, is preserved to match its recorded SHA-256; always specify paths explicitly. See [original execution evidence](royer/evidence.json), [independent CSV audit](royer/audit_royer.json) and [18 aggregate cases](royer/summary.csv). Original run on 2026-12-16 reported Arrow roundtrip and DuckDB bidirectional equality; independent review on 2026-12-17 verified all six CSV/Parquet file hashes and recalculated every prediction and metric from supplied CSVs (maximum prediction difference 4.88e-11 mg/L). Original ZIP not supplied to this review, Parquet not independently decoded here; original runtime package versions not in evidence; no claim of external reproducibility.
 
+## Integrated manuscript and field-data gate
+
+See the [bilingual exploratory manuscript](MANUSCRIPT_ES_EN.md), containing the synthetic model equations, its numerical results and the Royer endpoint comparison. A directly relevant spatial study (Trujillo-Rogel et al., 2026) reports data availability upon reasonable request; no spatial raw observations have been obtained. Field validation of the interior minimum remains pending.
+
 ## Reproduction and evidence
 
 The frozen [joint synthetic pilot protocol](pilot/PROTOCOL_ES_EN.md), [sources](pilot/SOURCES_ES_EN.md), [code](pilot/run.py), and [execution manifest](pilot/evidence.json) are preserved. Run all three synthetic pilots together with `python pilot/run.py --output-root <existing-directory>` in an environment with NumPy, pandas and matplotlib. Arrow/DuckDB are used only if available. The original run reported deterministic repeat; hashes of all nine CSV tables and six figures were independently matched on 2026-12-17. This draft contains only the relevant summary/scenario tables; other artifacts can be regenerated; the full original archive remains in DATUM LAB. No employer data are used.
