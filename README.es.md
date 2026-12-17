@@ -4,6 +4,12 @@
 
 **Autor:** Ricardo Rubio Albacete · DATUM LAB · [ORCID](https://orcid.org/0009-0000-2425-584X)
 
+## Candidato editorial v0.2 (17-12-2026)
+
+[Manuscrito bilingüe revisado](manuscript/DATUM_L02_Candidate_ES_EN_v0.2.md) · [Revisión crítica](review/REVIEW_ES_EN.md) · [Manifiesto de auditoría](review/REVIEW_MANIFEST.json).
+
+Recurrencia independiente confirma 432 configuraciones y 2.952 puntos de perfil; refinamiento posterior N80/N160 conserva 17/72 escenarios. Sin validación de campo. Los resultados previos quedan intactos; el candidato actual sustituye interpretaciones editoriales anteriores, no las evidencias congeladas. Candidato exploratorio, sin revisión por pares ni aprobación para difusión.
+
 ## Pregunta y hallazgos preliminares
 
 ¿Puede la salida mezclada ocultar mínimos espaciales de OD? El piloto **sintético** estacionario de dos capas (L02-E01) ensayó 72 escenarios a seis resoluciones (432 configuraciones). A 40 celdas, 17/72 escenarios presentaban una salida mezclada igual o superior a 5 mg/L y un mínimo local por debajo de 5 mg/L. Máxima diferencia salida menos mínimo: 4,431 mg/L. Las 72 diferencias entre N20 y N40 del mínimo fueron inferiores a 0,1 mg/L (máximo 0,02101); residuo relativo máximo de balance 1,032e-14. Esto es consistencia numérica de un modelo simplificado, no evidencia biológica. Véanse [escenarios](pilot/L02_scenarios.csv) y [auditoría anterior](pilot/audit_existing.json).
