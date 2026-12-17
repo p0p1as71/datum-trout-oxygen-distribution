@@ -1,0 +1,27 @@
+{
+  "audit": "PASS",
+  "scope": "independent recurrence; SQLite aggregate; refinement after original exploratory results, not preregistered",
+  "scenarios": 432,
+  "profiles_checked": 2952,
+  "max_numeric_error": 4.938938147347471e-12,
+  "max_profile_error": 4.994227253973804e-12,
+  "n40_sql": [
+    72,
+    17,
+    4.43142857143,
+    1.03179875991e-14,
+    0.121904761905
+  ],
+  "same_outlet_counterexample": [
+    "220-0.35-uniform-0.0-1.0",
+    "220-0.8-uniform-0.0-1.0",
+    5.55333333333,
+    5.55333333333,
+    1.1219047619
+  ],
+  "n80_max_abs_change": 0.010806950181645014,
+  "n160_max_abs_change_from80": 0.0054815938525729635,
+  "n80_masked": 17,
+  "n160_masked": 17,
+  "source_sha256": "46bc3f42615257b371d5eadaa19cb69db799c44b8fbddc9ff2ef2b821e8f512d"
+}
