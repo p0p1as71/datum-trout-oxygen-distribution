@@ -1,0 +1,37 @@
+{
+  "study": "L02",
+  "classification": "post-hoc editorial audit; no model tuning; no field acceptance",
+  "utc": "2026-12-17T18:36:32.431616+00:00",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "sqlite": "3.55.0"
+  },
+  "inputs": {
+    "L02_scenarios.csv": "46bc3f42615257b371d5eadaa19cb69db799c44b8fbddc9ff2ef2b821e8f512d",
+    "L02_profiles.csv": "922cb95914fe81fc432fb19462a9a73db25d9ee00b65bae729b1a6a12d5bb5e1"
+  },
+  "artifacts": {
+    "REVIEW_ES_EN.md": "8d13ac4832e7cc9febf1706d9955119dac8089bad08e6e2cec4f51d2ad3ef397",
+    "check_l02.json": "a13536f160b9ed010e2bbe42a102d83deaeee6f78aa9a68e29321cfd03171f2d",
+    "check_l02.py": "781854cd5279d4a5d6ebaeb69f8525e9e2ef595c9502a54af0a8b5fd97d15eab"
+  },
+  "parquet_duckdb_arrow": "not independently executed; dependencies absent; original evidence preserved",
+  "author_review": "pending",
+  "editorial_candidate": {
+    "markdown": {
+      "sha256": "196b37992a57e4d49235a2da13e84813612be78a0d025d0f5262fb8d64e3c841",
+      "bytes": 14388
+    },
+    "generated_pdf": {
+      "sha256": "5c62e445aec5f02bb29da9966c106129253c0525f4b649f17640360634006e5e",
+      "bytes": 100277
+    },
+    "saved_library_pdf": {
+      "sha256": "e20356b1add6029555ac2a5997422b17ebc6d23d0aa9a5e33d91d34a19df146a",
+      "bytes": 125263
+    },
+    "readback_verification": "5 pages, exact extracted text and rendered pixels; saved PDF bytes differ from local render; both hashes recorded"
+  }
+}
