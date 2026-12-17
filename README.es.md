@@ -33,6 +33,10 @@ python royer/audit_royer.py /ruta/al/directorio-de-ejecucion --code royer/royer_
 
 Se conserva el código exacto v0.2, incluidos sus valores por defecto históricos, para mantener su huella SHA-256; especificar siempre las rutas explícitamente. Véanse la [evidencia original](royer/evidence.json), la [auditoría independiente del CSV](royer/audit_royer.json) y los [18 casos agregados](royer/summary.csv). La ejecución del 2026-12-16 registró equivalencia Arrow y DuckDB; el 2026-12-17 se verificaron las seis huellas CSV/Parquet y se recalcularon todas las predicciones y métricas a partir de los CSV aportados (diferencia máxima de predicción: 4,88e-11 mg/L). El ZIP original no se aportó a esta revisión, Parquet no se decodificó independientemente aquí y las versiones de dependencias de la ejecución original no constan en su evidencia; no se declara reproducibilidad externa.
 
+## Manuscrito integrado y datos de campo pendientes
+
+Véase el [manuscrito exploratorio bilingüe](MANUSCRIPT_ES_EN.md), con las ecuaciones del modelo sintético, sus resultados numéricos y el contraste de extremos de Royer. Un estudio espacial pertinente (Trujillo-Rogel et al., 2026) declara disponibilidad de datos previa solicitud razonable; no se han obtenido observaciones espaciales originales. La validación de mínimos interiores sigue pendiente.
+
 ## Reproducción y evidencias
 
 Se preservan el [protocolo congelado del piloto sintético conjunto](pilot/PROTOCOL_ES_EN.md), las [fuentes](pilot/SOURCES_ES_EN.md), el [código](pilot/run.py) y el [manifiesto de ejecución](pilot/evidence.json). Ejecutar los tres pilotos conjuntamente con `python pilot/run.py --output-root <directorio-existente>` en un entorno con NumPy, pandas y matplotlib. Arrow/DuckDB solo se usan si están disponibles. La ejecución original registró repetición determinista; el 2026-12-17 se cotejaron las huellas de las nueve tablas CSV y seis figuras. Este borrador contiene las tablas de resumen/escenarios pertinentes; el resto se puede regenerar y el archivo original completo permanece en DATUM LAB. No se utilizan datos empresariales.
