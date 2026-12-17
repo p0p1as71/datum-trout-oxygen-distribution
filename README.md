@@ -4,6 +4,12 @@
 
 **Author:** Ricardo Rubio Albacete · DATUM LAB · [ORCID](https://orcid.org/0009-0000-2425-584X)
 
+## Editorial candidate v0.2 (2026-12-17)
+
+[Revised bilingual manuscript](manuscript/DATUM_L02_Candidate_ES_EN_v0.2.md) · [Critical review](review/REVIEW_ES_EN.md) · [Audit manifest](review/REVIEW_MANIFEST.json).
+
+Independent recurrence confirms 432 configurations and 2,952 profile points; post-hoc N80/N160 refinement retains 17/72 scenarios. No field validation. Earlier pilot and external experiment outputs remain unchanged; this candidate supersedes prior editorial interpretations, not the frozen evidence. Exploratory preprint candidate only; not peer-reviewed or approved for release.
+
 ## Research question and preliminary findings
 
 Can mixed outlet DO conceal a spatial minimum? The **synthetic** steady two-layer pilot (L02-E01) tested 72 scenarios at six numerical resolutions (432 configurations). At 40 cells, 17/72 scenarios had a mixed outlet at least 5 mg/L and a local minimum below 5 mg/L. Maximum outlet minus minimum: 4.431 mg/L. All 72 N20/N40 differences in minimum were below 0.1 mg/L (maximum 0.02101); maximum relative mass-balance residual 1.032e-14. This is numerical consistency of a simplified model, not biological evidence. See [scenarios](pilot/L02_scenarios.csv) and [prior audit](pilot/audit_existing.json).
