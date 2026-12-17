@@ -4,11 +4,17 @@
 
 **Autor:** Ricardo Rubio Albacete · DATUM LAB · [ORCID](https://orcid.org/0009-0000-2425-584X)
 
-## Candidato editorial v0.2 (17-12-2026)
+## Preprint exploratorio v0.2.1 — 17-12-2026
+
+[PDF bilingüe](manuscript/DATUM_L02_Preprint_ES_EN_v0.2.1.pdf) · [Texto fuente](manuscript/DATUM_L02_Preprint_ES_EN_v0.2.1.md) · [Derechos y difusión](publication/RIGHTS_AND_RELEASE.md) · [Manifiesto SHA-256](publication/PUBLICATION_MANIFEST.json).
+
+El autor autorizó su difusión como preprint exploratorio el 17-12-2026. No revisado por pares ni validado en campo; no es una consigna operacional. No hay DOI asignado a esta línea. El texto original está bajo CC BY 4.0, el software MIT; los datos de terceros conservan sus derechos.
+
+## Candidato editorial histórico v0.2 (17-12-2026)
 
 [Manuscrito bilingüe revisado](manuscript/DATUM_L02_Candidate_ES_EN_v0.2.md) · [Revisión crítica](review/REVIEW_ES_EN.md) · [Manifiesto de auditoría](review/REVIEW_MANIFEST.json).
 
-Recurrencia independiente confirma 432 configuraciones y 2.952 puntos de perfil; refinamiento posterior N80/N160 conserva 17/72 escenarios. Sin validación de campo. Los resultados previos quedan intactos; el candidato actual sustituye interpretaciones editoriales anteriores, no las evidencias congeladas. Candidato exploratorio, sin revisión por pares ni aprobación para difusión.
+Recurrencia independiente confirma 432 configuraciones y 2.952 puntos de perfil; refinamiento posterior N80/N160 conserva 17/72 escenarios. Sin validación de campo. Los resultados previos quedan intactos; el candidato actual sustituye interpretaciones editoriales anteriores, no las evidencias congeladas. Candidato histórico, sustituido por v0.2.1 arriba.
 
 ## Pregunta y hallazgos preliminares
 
@@ -27,6 +33,8 @@ Recurrencia independiente confirma 432 configuraciones y 2.952 puntos de perfil;
 La salida supera a la entrada en 549 parejas, es menor en 141 e igual en 6. Son observaciones de dos extremos, sin medición interior, ajuste por tiempo de tránsito, transferencia de masa ni estimación independiente de respiración. No validan ni calibran los mínimos espaciales del modelo. Los ejercicios sintético y observacional permanecen separados.
 
 ## Dataset Royer: reproducción
+
+Para nuevas ejecuciones, [variante portátil](royer/royer_exploratory_portable.py) con `--source` y `--output-root` obligatorios. Se conserva el script histórico por trazabilidad; la variante portátil no se ha vuelto a ejecutar con el ZIP fuente.
 
 Obtener el ZIP original de Edouard Royer (2022), *Royer & Pastres, Kalman Filter applied to Oxygen estimation in Land-based Aquaculture*, Zenodo v1: [10.5281/zenodo.7309038](https://doi.org/10.5281/zenodo.7309038) (MD5 publicado `f7571e6edc47bb8421205ce2161b0f20`; CC BY 4.0 según procedencia original). Artículo relacionado [10.1007/s10499-022-01028-w](https://doi.org/10.1007/s10499-022-01028-w). No se redistribuyen el ZIP fuente, las filas emparejadas ni los pronósticos individuales. El resumen incluido es un derivado de DATUM LAB, no un resultado original de los autores.
 
@@ -49,6 +57,6 @@ Se preservan el [protocolo congelado del piloto sintético conjunto](pilot/PROTO
 
 ## Estado científico
 
-Investigación exclusivamente exploratoria. No se declara aceptación científica, consigna operativa, despliegue, validación de campo independiente ni DOI para esta línea. Preparar el repositorio no implica autorización de publicación. Las fuentes de terceros conservan sus derechos respectivos. El software original se rige por la licencia MIT del repositorio.
+Investigación exclusivamente exploratoria. No se declara aceptación científica, consigna operativa, despliegue, validación de campo independiente ni DOI para esta línea. La autorización de publicación se limita al preprint v0.2.1. Las fuentes de terceros conservan sus derechos respectivos. El software original se rige por la licencia MIT del repositorio.
 
 [L01 — Biometric sampling](https://github.com/p0p1as71/datum-trout-biometric-sampling) · [L01 preprint](https://doi.org/10.5281/zenodo.25167461)
